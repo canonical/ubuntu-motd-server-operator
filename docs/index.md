@@ -2,7 +2,7 @@
 
 The `ubuntu-motd-server` operator is a [Juju](https://juju.is/) [charm](https://documentation.ubuntu.com/juju/3.6/reference/charm/) that deploys and manages the Ubuntu MOTD server on Kubernetes. The server provides Ubuntu Message Of The Day (MOTD) content to Ubuntu systems.
 
-The charm runs the server as a Flask application and manages its configuration through Juju. You define the files to serve in the `files` configuration option, including version-, architecture-, and cloud-specific MOTD files. The server selects the most specific `index` file for each client from its `User-Agent` header, and the charm provides an `ingress` integration to expose it.
+The charm runs the server as a Flask application and manages its configuration through Juju. You define the files to serve in the `files` configuration option, including version-, architecture-, and cloud-specific MOTD files. The server selects the most specific `index` file for each client from its `User-Agent` header.
 
 It is tested on [Canonical Kubernetes](https://ubuntu.com/kubernetes) and is intended for DevOps and SRE teams that manage Ubuntu deployments and need to control the MOTD their systems receive.
 
