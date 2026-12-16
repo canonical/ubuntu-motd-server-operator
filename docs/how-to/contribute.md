@@ -9,5 +9,5 @@ Our documentation is also available alongside the [source code on GitHub](https:
 You may open a pull request with your documentation changes, or you can
 [file a bug](https://github.com/canonical/ubuntu-motd-server-operator/issues) to provide constructive feedback or suggestions.
 
-See [CONTRIBUTING.md](https://github.com/canonical/netbox-k8s-operator/blob/main/CONTRIBUTING.md)
+See [CONTRIBUTING.md](https://github.com/canonical/ubuntu-motd-server-operator/blob/main/CONTRIBUTING.md)
 for information on contributing to the source code.
