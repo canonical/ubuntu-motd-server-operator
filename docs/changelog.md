@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 Each revision is versioned by the date of the revision.
 
+## 2026-12-16
+
+- Updated the documentation home page to the Mature home page pattern, with a categorized
+  "In this documentation" table and a "How this documentation is organized" section.
+
 ## 2026-11-17
 
 - Upgraded the charm to `paas-charm` 2.0 on Ubuntu 26.04 LTS.
