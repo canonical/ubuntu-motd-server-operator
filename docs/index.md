@@ -14,7 +14,7 @@ It is tested on [Canonical Kubernetes](https://ubuntu.com/kubernetes) and is int
 | **Deployment** | [Configurations](reference/configurations.md) \| [Integrations](reference/integrations.md) |
 | **Operations** | [Upgrade the charm](how-to/upgrade.md) |
 | **Design** | [Architecture overview](reference/architecture-overview.md) \| [Charm architecture](reference/charm-architecture.md) |
-| **Security** | [Security overview](explanation/security.md) |
+| **Security** | [Overview](explanation/security.md) |
 
 ## How this documentation is organized
 
